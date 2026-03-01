@@ -132,6 +132,7 @@ export default function App() {
       {!isMobile && (
         <div style={{
           width: isComplete ? "0px" : "420px",
+          height: "100vh",
           overflow: "hidden",
           transition: "width 0.6s cubic-bezier(0.4, 0, 0.2, 1)",
           borderRight: isComplete ? "none" : "1px solid rgba(255,255,255,0.04)",

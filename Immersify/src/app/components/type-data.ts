@@ -1,4 +1,4 @@
-import defaultImage from "figma:asset/b367426ba1c96215e93dfa980504944c38736c3c.png";
+import defaultImage from "@/assets/b367426ba1c96215e93dfa980504944c38736c3c.png";
 
 export interface PokemonType {
   name: string;
